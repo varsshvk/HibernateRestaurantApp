@@ -1,0 +1,23 @@
+<hibernate-configuration>
+ 
+    <session-factory>
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/TaskHibernate</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Varssha@2004</property>
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="show_sql">true</property>
+        
+        
+         <!-- Mapped model classes -->
+        <mapping class="Model.Customer"/>
+        <mapping class="Model.Tables"/>
+        <mapping class="Model.Reservation"/>
+        <mapping class="Model.MenuItem"/>
+        <mapping class="Model.Order"/>
+        <mapping class="Model.OrderItem"/>
+
+    </session-factory>
+</hibernate-configuration>
+ 
